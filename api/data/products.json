@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T01:30:33.354743",
+  "lastUpdated": "2026-12-03T06:30:37.615219",
   "products": {
     "pampers-newborn-74": {
       "name": "Pampers Premium Protection Newborn",
@@ -10,35 +10,35 @@
         {
           "id": 1,
           "name": "Bol.com",
-          "price": 13.87,
+          "price": 13.33,
           "deliveryCost": 0,
           "type": "online",
           "rating": 4.6,
           "stock": true,
-          "promo": null,
-          "lastUpdated": "2026-12-02 01:30:12"
+          "promo": "1+1 gratis",
+          "lastUpdated": "2026-12-03 06:30:16"
         },
         {
           "id": 2,
           "name": "Kruidvat",
-          "price": 11.6,
+          "price": 12.43,
           "deliveryCost": 2.99,
           "type": "physical",
           "rating": 4.5,
           "stock": true,
-          "promo": "2e halve prijs",
-          "lastUpdated": "2026-12-02 01:30:15"
+          "promo": "25% korting",
+          "lastUpdated": "2026-12-03 06:30:19"
         },
         {
           "id": 3,
           "name": "Albert Heijn",
-          "price": 14.74,
+          "price": 14.39,
           "deliveryCost": 3.95,
           "type": "both",
           "rating": 4.3,
-          "stock": true,
-          "promo": "2e halve prijs",
-          "lastUpdated": "2026-12-02 01:30:18"
+          "stock": false,
+          "promo": null,
+          "lastUpdated": "2026-12-03 06:30:22"
         }
       ]
     },
@@ -51,35 +51,35 @@
         {
           "id": 1,
           "name": "Bol.com",
-          "price": 19.71,
+          "price": 19.78,
           "deliveryCost": 0,
           "type": "online",
           "rating": 4.6,
           "stock": true,
           "promo": null,
-          "lastUpdated": "2026-12-02 01:30:21"
+          "lastUpdated": "2026-12-03 06:30:25"
         },
         {
           "id": 2,
           "name": "Kruidvat",
-          "price": 17.56,
+          "price": 17.77,
           "deliveryCost": 2.99,
           "type": "physical",
           "rating": 4.5,
           "stock": true,
-          "promo": "2e halve prijs",
-          "lastUpdated": "2026-12-02 01:30:24"
+          "promo": "25% korting",
+          "lastUpdated": "2026-12-03 06:30:28"
         },
         {
           "id": 3,
           "name": "Albert Heijn",
-          "price": 20.47,
+          "price": 20.87,
           "deliveryCost": 3.95,
           "type": "both",
           "rating": 4.3,
-          "stock": true,
+          "stock": false,
           "promo": "1+1 gratis",
-          "lastUpdated": "2026-12-02 01:30:27"
+          "lastUpdated": "2026-12-03 06:30:31"
         }
       ]
     },
@@ -92,24 +92,24 @@
         {
           "id": 1,
           "name": "Bol.com",
-          "price": 3.7,
+          "price": 3.76,
           "deliveryCost": 0,
           "type": "online",
           "rating": 4.6,
           "stock": true,
-          "promo": null,
-          "lastUpdated": "2026-12-02 01:30:30"
+          "promo": "1+1 gratis",
+          "lastUpdated": "2026-12-03 06:30:34"
         },
         {
           "id": 2,
           "name": "Kruidvat",
-          "price": 2.57,
+          "price": 2.93,
           "deliveryCost": 2.99,
           "type": "physical",
           "rating": 4.5,
-          "stock": true,
+          "stock": false,
           "promo": null,
-          "lastUpdated": "2026-12-02 01:30:33"
+          "lastUpdated": "2026-12-03 06:30:37"
         }
       ]
     }
@@ -117,7 +117,7 @@
   "metadata": {
     "totalProducts": 3,
     "totalPrices": 8,
-    "scrapeDate": "2026-12-02",
-    "scrapeTime": "01:30:33"
+    "scrapeDate": "2026-12-03",
+    "scrapeTime": "06:30:37"
   }
 }
